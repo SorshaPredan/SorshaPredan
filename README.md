@@ -58,6 +58,6 @@ The project explores forest health and tree responses to environmental factors.
 02. Remote Sensing – University Coursework 2025
 University coursework focused on remote sensing techniques and their applications in environmental analysis.
 The repository includes practical exercises and materials developed during the university course.
-[View Repository](https://github.com/SorshaPredan/Telerilevamento_2025)
+[Telerilevamento_2025](https://github.com/SorshaPredan/Telerilevamento_2025)
 
 
