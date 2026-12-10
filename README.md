@@ -53,7 +53,7 @@ ISIS Paolino d'Aquileia, Cividale del Friuli, Italy
 01. Forest Ecology & Dendrochronology – Gembloux Agro-Bio Tech
 Master's thesis research focused on forest ecology, radial growth, bark necrosis and dendrochronological analysis.
 The project explores forest health and tree responses to environmental factors.
-[View Repository](https://github.com/SorshaPredan/Gembloux%20Agro-Bio%20Tech)
+[Gembloux Agro-Bio Tech](https://github.com/SorshaPredan/Gembloux-Agro-Bio-Tech)
 
 02. Remote Sensing – University Coursework 2025
 University coursework focused on remote sensing techniques and their applications in environmental analysis.
